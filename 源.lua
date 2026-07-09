@@ -100,4 +100,4 @@ InvTab:Button({
     Title = "刷新宝箱列表",
     Callback = RefreshInventoryUI
 })
-Window:Paragraph({Title = "作者QQ：3939753831",Desc = "自动宝箱拾取工具"})
+Window:Paragraph({Title = "作者QQ：3939753831",Desc = "TM工具"})
